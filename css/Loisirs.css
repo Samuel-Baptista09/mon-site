@@ -1,0 +1,62 @@
+#container {
+    margin: auto;
+}
+body {
+    margin: 0px;
+    background-color: white;
+}
+header {
+    border: solid red 1px;
+}
+nav {
+    border: solid blue 1px;
+    
+        height: 100px;
+}
+#container nav ul {
+    display: flex;
+    justify-self: center;
+}
+main {
+    border: solid green 1px
+}
+footer {
+    border: solid purple 1px;
+    color: black;
+    display: flex;
+    justify-content: center;
+}
+nav li a {
+    padding: 30px 30px 30px 30px;
+    background-color: rgb(14, 43, 128);
+    border-radius: 40px;
+    text-decoration: none;
+    margin-inline: 25px;
+    color: white;
+    
+}
+
+nav li {
+    list-style-type: none;
+    margin-top: 40px;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+.container {
+    min-height: 100%;
+    position: relative;
+}
+footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+
+nav li a:hover {
+    padding: 30px 30px 30px 30px;
+    background-color: black;
+    color: white;
+}
