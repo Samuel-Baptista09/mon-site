@@ -17,26 +17,26 @@ nav {
     justify-self: center;
 }
 main {
-    h1{    
-    border: solid green 1px;
-        color: black;
-        display: flex;
-        justify-content: center;
-    }
     
-    h2 {
-        display: flex;
-        justify-content: center;
-        color: black;
-    }
     
-    ul{
-        display: flex;
-        justify-content: center;
-        color: black;
-        list-style-type: none;
-
-    }
+    
+}
+main h1{    
+border: solid green 1px;
+    color: black;
+    display: flex;
+    justify-content: center;
+}
+main ul{
+    display: flex;
+    justify-content: center;
+    color: black;
+    list-style-type: none;
+}
+main h2 {
+    display: flex;
+    justify-content: center;
+    color: black;
 }
 main p {
     margin: 5px;
